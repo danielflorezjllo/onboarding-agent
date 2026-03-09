@@ -11,7 +11,7 @@ This repository contains a complete, stack-agnostic blueprint for creating an AI
 agent that takes a new developer from "just cloned the repo" to "shipped my first feature"
 — guided entirely by an AI agent inside their IDE.
 
-It was extracted from a production system at [Caseware](https://www.caseware.com) that
+It was extracted from a production onboarding system that
 onboards engineers into a large TypeScript/Java monorepo with 100+ applications.
 
 **This is not a library or a framework.** It's a set of files you copy into your
@@ -164,8 +164,3 @@ The onboarding follows a deliberate progression:
 This blueprint is open for adoption and modification. Attribution appreciated.
 
 ---
-
-## Credits
-
-Extracted from the Caseware developer onboarding system.
-Patterns documented by analyzing a production 13-phase AI-guided onboarding pipeline.
